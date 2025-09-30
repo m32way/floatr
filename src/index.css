@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+html {
+  background: transparent;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+  overflow: hidden;
+  border-radius: 12px;
+}
